@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/lambda-calculus/lambda-calculus.iml" filepath="$PROJECT_DIR$/.idea/modules/lambda-calculus/lambda-calculus.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/lambda-calculus/lambda-calculus.lambda-calculus-build.iml" filepath="$PROJECT_DIR$/.idea/modules/lambda-calculus/lambda-calculus.lambda-calculus-build.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/lambda-calculus/lambda-calculus.main.iml" filepath="$PROJECT_DIR$/.idea/modules/lambda-calculus/lambda-calculus.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/lambda-calculus/lambda-calculus.test.iml" filepath="$PROJECT_DIR$/.idea/modules/lambda-calculus/lambda-calculus.test.iml" />
+    </modules>
+  </component>
+</project>

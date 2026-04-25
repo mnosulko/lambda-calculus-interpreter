@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<testsuite hostname="DESKTOP-1PC9R0B" name="lambda.SubstitutionTest" tests="20" errors="0" failures="0" skipped="0" time="0.126" timestamp="2026-04-25T17:10:03">
+          <properties>
+      <property name="jline.esc.timeout" value="0"/><property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/><property name="sun.boot.library.path" value="C:\Program Files\Java\jre1.8.0_471\bin"/><property name="java.vm.version" value="25.471-b09"/><property name="java.vm.vendor" value="Oracle Corporation"/><property name="java.vendor.url" value="https://java.oracle.com/"/><property name="path.separator" value=";"/><property name="jna.loaded" value="true"/><property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/><property name="file.encoding.pkg" value="sun.io"/><property name="user.country" value="UA"/><property name="user.script" value=""/><property name="sun.java.launcher" value="SUN_STANDARD"/><property name="sun.os.patch.level" value=""/><property name="jna.nosys" value="true"/><property name="java.vm.specification.name" value="Java Virtual Machine Specification"/><property name="user.dir" value="C:\Users\Admin\lambda-calculus"/><property name="java.runtime.version" value="1.8.0_471-b09"/><property name="java.awt.graphicsenv" value="sun.awt.Win32GraphicsEnvironment"/><property name="java.endorsed.dirs" value="C:\Program Files\Java\jre1.8.0_471\lib\endorsed"/><property name="os.arch" value="amd64"/><property name="java.io.tmpdir" value="C:\Users\Admin\AppData\Local\Temp\"/><property name="line.separator" value="
+"/><property name="java.vm.specification.vendor" value="Oracle Corporation"/><property name="log4j.ignoreTCL" value="true"/><property name="user.variant" value=""/><property name="os.name" value="Windows 11"/><property name="sun.jnu.encoding" value="Cp1251"/><property name="jnidispatch.path" value="C:\Users\Admin\AppData\Local\Temp\jna-63116079\jna335206949863866822.dll"/><property name="java.library.path" value="C:\Program Files\Java\jre1.8.0_471\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;C:\Program Files (x86)\sbt\bin;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\nodejs\;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;C:\Program Files (x86)\sbt\bin;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\nodejs\;C:\astro;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;C:\Program Files (x86)\sbt\bin;C:\Program Files\Docker\Docker\resources\bin;C:\Users\Admin\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\Admin\AppData\Local\Programs\Python\Python313\;C:\Users\Admin\AppData\Local\Programs\Python\Launcher\;C:\Program Files\MySQL\MySQL Server 8.4\bin;C:\Users\Admin\AppData\Local\Pr;C:\Users\Admin\AppData\Local\Programs\Microsoft VS Code\bin;."/><property name="java.specification.name" value="Java Platform API Specification"/><property name="java.class.version" value="52.0"/><property name="sbt.ipcsocket.tmpdir" value="C:\Users\Admin\AppData\Local\Temp\.sbt4779a38a\ipcsocket"/><property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/><property name="os.version" value="10.0"/><property name="swoval.tmpdir" value="C:\Users\Admin\AppData\Local\Temp\.sbt4779a38a\swoval"/><property name="user.home" value="C:\Users\Admin"/><property name="user.timezone" value="Europe/Helsinki"/><property name="java.awt.printerjob" value="sun.awt.windows.WPrinterJob"/><property name="file.encoding" value="UTF-8"/><property name="java.specification.version" value="1.8"/><property name="java.class.path" value="C:\Program Files (x86)\sbt\\bin\sbt-launch.jar"/><property name="user.name" value="Admin"/><property name="jline.shutdownhook" value="false"/><property name="java.vm.specification.version" value="1.8"/><property name="sun.java.command" value="xsbt.boot.Boot test"/><property name="java.home" value="C:\Program Files\Java\jre1.8.0_471"/><property name="sun.arch.data.model" value="64"/><property name="user.language" value="uk"/><property name="java.specification.vendor" value="Oracle Corporation"/><property name="awt.toolkit" value="sun.awt.windows.WToolkit"/><property name="java.vm.info" value="mixed mode"/><property name="java.version" value="1.8.0_471"/><property name="java.ext.dirs" value="C:\Program Files\Java\jre1.8.0_471\lib\ext;C:\WINDOWS\Sun\Java\lib\ext"/><property name="sun.boot.class.path" value="C:\Program Files\Java\jre1.8.0_471\lib\resources.jar;C:\Program Files\Java\jre1.8.0_471\lib\rt.jar;C:\Program Files\Java\jre1.8.0_471\lib\jsse.jar;C:\Program Files\Java\jre1.8.0_471\lib\jce.jar;C:\Program Files\Java\jre1.8.0_471\lib\charsets.jar;C:\Program Files\Java\jre1.8.0_471\lib\jfr.jar;C:\Program Files\Java\jre1.8.0_471\classes"/><property name="java.vendor" value="Oracle Corporation"/><property name="sun.stderr.encoding" value="cp866"/><property name="java.specification.maintenance.version" value="6"/><property name="file.separator" value="\"/><property name="java.vendor.url.bug" value="https://bugreport.sun.com/bugreport/"/><property name="sun.io.unicode.encoding" value="UnicodeLittle"/><property name="sun.cpu.endian" value="little"/><property name="sun.stdout.encoding" value="cp866"/><property name="sun.desktop" value="windows"/><property name="sun.cpu.isalist" value="amd64"/>
+    </properties>
+          <testcase classname="lambda.SubstitutionTest" name="Var equality" time="0.043">
+                      
+                    </testcase><testcase classname="lambda.SubstitutionTest" name="Abs equality" time="0.009">
+                      
+                    </testcase><testcase classname="lambda.SubstitutionTest" name="App equality" time="0.003">
+                      
+                    </testcase><testcase classname="lambda.SubstitutionTest" name="freeVars of variable" time="0.004">
+                      
+                    </testcase><testcase classname="lambda.SubstitutionTest" name="freeVars of abstraction binds param" time="0.0">
+                      
+                    </testcase><testcase classname="lambda.SubstitutionTest" name="freeVars of abstraction leaves other vars free" time="0.0">
+                      
+                    </testcase><testcase classname="lambda.SubstitutionTest" name="freeVars of application" time="0.0">
+                      
+                    </testcase><testcase classname="lambda.SubstitutionTest" name="Rule 1: [N/x]x = N" time="0.0">
+                      
+                    </testcase><testcase classname="lambda.SubstitutionTest" name="Rule 2: [N/x]a = a when a != x" time="0.005">
+                      
+                    </testcase><testcase classname="lambda.SubstitutionTest" name="Rule 3: [N/x](P Q) = ([N/x]P [N/x]Q)" time="0.0">
+                      
+                    </testcase><testcase classname="lambda.SubstitutionTest" name="Rule 4: [N/x](λx.P) = λx.P" time="0.002">
+                      
+                    </testcase><testcase classname="lambda.SubstitutionTest" name="Rule 5: [N/x](λy.P) = λy.P when x not free in P" time="0.0">
+                      
+                    </testcase><testcase classname="lambda.SubstitutionTest" name="Rule 6: [N/x](λy.P) = λy.[N/x]P when y not free in N" time="0.0">
+                      
+                    </testcase><testcase classname="lambda.SubstitutionTest" name="Rule 7: alpha-conversion avoids capture" time="0.051">
+                      
+                    </testcase><testcase classname="lambda.SubstitutionTest" name="betaStep: (λx.x) y reduces to y" time="0.004">
+                      
+                    </testcase><testcase classname="lambda.SubstitutionTest" name="betaStep: variable does not reduce" time="0.0">
+                      
+                    </testcase><testcase classname="lambda.SubstitutionTest" name="betaStep: abstraction with no redex" time="0.003">
+                      
+                    </testcase><testcase classname="lambda.SubstitutionTest" name="normalize: identity applied to y" time="0.002">
+                      
+                    </testcase><testcase classname="lambda.SubstitutionTest" name="normalize: K combinator" time="0.0">
+                      
+                    </testcase><testcase classname="lambda.SubstitutionTest" name="normalize: Omega hits step limit" time="0.0">
+                      
+                    </testcase>
+          <system-out><![CDATA[]]></system-out>
+          <system-err><![CDATA[]]></system-err>
+        </testsuite>

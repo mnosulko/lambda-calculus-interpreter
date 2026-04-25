@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ScalaCompilerConfiguration">
+    <option name="separateProdTestSources" value="true" />
+    <profile name="sbt 1" modules="lambda-calculus,lambda-calculus.main,lambda-calculus.test,lambda-calculus_6420,lambda-calculus_6420.main,lambda-calculus_6420.test" />
+  </component>
+</project>

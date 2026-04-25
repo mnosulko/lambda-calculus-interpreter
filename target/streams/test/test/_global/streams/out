@@ -1,0 +1,29 @@
+[0m[[0m[0mdebug[0m] [0m[0mRunning TaskDef(lambda.SubstitutionTest, org.scalatest.tools.Framework$$anon$1@48bb2ad6, false, [SuiteSelector])[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mSubstitutionTest:[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- Var equality[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- Abs equality[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- App equality[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- freeVars of variable[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- freeVars of abstraction binds param[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- freeVars of abstraction leaves other vars free[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- freeVars of application[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- Rule 1: [N/x]x = N[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- Rule 2: [N/x]a = a when a != x[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- Rule 3: [N/x](P Q) = ([N/x]P [N/x]Q)[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- Rule 4: [N/x](λx.P) = λx.P[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- Rule 5: [N/x](λy.P) = λy.P when x not free in P[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- Rule 6: [N/x](λy.P) = λy.[N/x]P when y not free in N[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- Rule 7: alpha-conversion avoids capture[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- betaStep: (λx.x) y reduces to y[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- betaStep: variable does not reduce[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- betaStep: abstraction with no redex[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- normalize: identity applied to y[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- normalize: K combinator[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- normalize: Omega hits step limit[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[36mRun completed in 827 milliseconds.[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[36mTotal number of tests run: 20[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[36mSuites: completed 1, aborted 0[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[36mTests: succeeded 20, failed 0, canceled 0, ignored 0, pending 0[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mAll tests passed.[0m[0m
+[0m[[0m[0mdebug[0m] [0m[0mPassed tests:[0m
+[0m[[0m[0mdebug[0m] [0m[0m	lambda.SubstitutionTest[0m

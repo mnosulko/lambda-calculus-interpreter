@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module external.linked.project.id="lambda-calculus:main [file:///C:/Users/Admin/lambda-calculus/]" external.linked.project.path="C:\Users\Admin\lambda-calculus" external.root.project.path="$MODULE_DIR$/../../.." external.system.id="SBT" external.system.module.type="sbtSourceSet" type="JAVA_MODULE" version="4">
+  <component name="DisplayModuleName">
+    <option name="name" value="lambda-calculus.main" />
+  </component>
+  <component name="NewModuleRootManager" LANGUAGE_LEVEL="JDK_21">
+    <output url="file://$MODULE_DIR$/../../../lambda-calculus-interpreter/target/scala-3.3.1/classes" />
+    <exclude-output />
+    <content url="file://$MODULE_DIR$/../../../lambda-calculus-interpreter/target/scala-3.3.1/resource_managed/main" />
+    <content url="file://$MODULE_DIR$/../../../lambda-calculus-interpreter/target/scala-3.3.1/src_managed/main" />
+    <content url="file://$MODULE_DIR$/../../../src/main" />
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="library" name="sbt: scala-sdk-3.3.1" level="project" />
+    <orderEntry type="library" name="sbt: org.scala-lang:scala3-library_3:3.3.1:jar" level="project" />
+    <orderEntry type="library" name="sbt: org.scala-lang:scala-library:2.13.10:jar" level="project" />
+  </component>
+</module>
